@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T14:16+00:00",
+ "maj": "2026-12-29T13:31+00:00",
  "debut_veille": "2026-10-12",
  "cible": "Mars 2027",
  "sources": [
@@ -101,14 +101,6 @@
   {
    "source": "Doctolib",
    "erreur": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "Vestiaire Collective",
-   "erreur": "TimeoutError: The read operation timed out"
-  },
-  {
-   "source": "Malt",
-   "erreur": "TimeoutError: The read operation timed out"
   }
  ],
  "offres": [
@@ -129,7 +121,7 @@
    "role": "coeur",
    "score": 105,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -150,7 +142,7 @@
    "role": "coeur",
    "score": 75,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -171,7 +163,7 @@
    "role": "coeur",
    "score": 75,
    "premiere_vue": "2026-11-20",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -192,7 +184,7 @@
    "role": "coeur",
    "score": 75,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -213,7 +205,7 @@
    "role": "coeur",
    "score": 75,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -234,7 +226,7 @@
    "role": "elargi",
    "score": 70,
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -256,7 +248,7 @@
    "score": 70,
    "premiere_vue": "2026-12-22",
    "derniere_vue": "2026-12-28",
-   "active": true,
+   "active": false,
    "nouveau": false
   },
   {
@@ -276,7 +268,7 @@
    "role": "elargi",
    "score": 70,
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -360,7 +352,7 @@
    "role": "elargi",
    "score": 70,
    "premiere_vue": "2026-10-28",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -381,7 +373,7 @@
    "role": "elargi",
    "score": 70,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -402,7 +394,7 @@
    "role": "elargi",
    "score": 70,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -423,7 +415,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -444,7 +436,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-28",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -465,7 +457,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-27",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -486,7 +478,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -507,7 +499,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-11-03",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -528,7 +520,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -549,7 +541,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-28",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -570,7 +562,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -591,7 +583,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-27",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -612,7 +604,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -654,7 +646,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -675,7 +667,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -717,7 +709,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -738,7 +730,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -759,7 +751,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -780,7 +772,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -801,7 +793,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -822,7 +814,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -843,7 +835,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -864,7 +856,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -885,7 +877,7 @@
    "role": "coeur",
    "score": 65,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -907,7 +899,7 @@
    "score": 55,
    "premiere_vue": "2026-12-08",
    "derniere_vue": "2026-12-28",
-   "active": true,
+   "active": false,
    "nouveau": false
   },
   {
@@ -927,7 +919,7 @@
    "role": "elargi",
    "score": 55,
    "premiere_vue": "2026-10-24",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -948,7 +940,7 @@
    "role": "elargi",
    "score": 55,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -990,7 +982,7 @@
    "role": "elargi",
    "score": 40,
    "premiere_vue": "2026-10-30",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1053,7 +1045,7 @@
    "role": "elargi",
    "score": 40,
    "premiere_vue": "2026-11-06",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1116,7 +1108,7 @@
    "role": "elargi",
    "score": 40,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1137,7 +1129,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-11-26",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1200,7 +1192,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-17",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1221,7 +1213,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1242,7 +1234,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1284,7 +1276,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1305,7 +1297,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-22",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1326,7 +1318,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1347,7 +1339,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1368,7 +1360,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1389,7 +1381,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-30",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1410,7 +1402,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-29",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1452,7 +1444,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-19",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1494,7 +1486,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-20",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1536,7 +1528,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1557,7 +1549,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1578,7 +1570,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1620,7 +1612,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-16",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1641,7 +1633,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-15",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1662,7 +1654,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-15",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1683,7 +1675,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1704,7 +1696,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1725,7 +1717,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1746,7 +1738,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1767,7 +1759,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -1830,7 +1822,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1872,7 +1864,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1893,7 +1885,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1914,7 +1906,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1977,7 +1969,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -1998,7 +1990,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -2019,7 +2011,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -2040,7 +2032,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -2061,7 +2053,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -2082,7 +2074,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -2103,7 +2095,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -2124,7 +2116,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -2145,7 +2137,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -2166,7 +2158,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -2187,7 +2179,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": false,
    "nouveau": false
   },
@@ -2208,7 +2200,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -2229,7 +2221,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   },
@@ -2250,7 +2242,7 @@
    "role": "elargi",
    "score": 30,
    "premiere_vue": "2026-10-12",
-   "derniere_vue": "2026-12-28",
+   "derniere_vue": "2026-12-29",
    "active": true,
    "nouveau": false
   }
